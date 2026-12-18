@@ -1,0 +1,130 @@
+{
+    "application": "AnantaGeoVision AI",
+    "sensor": "Sentinel-2",
+    "metadata": {
+        "width": 2060,
+        "height": 1399,
+        "crs": "EPSG:32644",
+        "bounds": [
+            225969.719005,
+            1922979.0029,
+            245642.783256,
+            1935996.036919
+        ],
+        "pixel_area_m2": 88.85852814883113,
+        "footprint_km2": 256.0849466132424
+    },
+    "cloud_statistics": {
+        "total_pixels": 2881940,
+        "valid_pixels": 2879415,
+        "excluded_pixels": 2525,
+        "cloud_pixels": 8,
+        "cloud_shadow_pixels": 0,
+        "unknown_pixels": 0,
+        "cloud_coverage_percent": 0.00027759078953760313,
+        "valid_coverage_percent": 99.9123854070522,
+        "excluded_coverage_percent": 0.08761459294780599,
+        "retained_scl_classes": [
+            4,
+            5,
+            6
+        ]
+    },
+    "spectral_statistics": {
+        "NDVI": {
+            "minimum": -0.4633987247943878,
+            "maximum": 0.914893627166748,
+            "mean": 0.29373659666980967,
+            "std": 0.2157402734467139,
+            "valid_pixels": 2879415,
+            "invalid_pixels": 2525,
+            "total_pixels": 2881940
+        },
+        "NDWI": {
+            "minimum": -0.8425174355506897,
+            "maximum": 0.5698925256729126,
+            "mean": -0.31454870173281724,
+            "std": 0.1955064155721124,
+            "valid_pixels": 2879415,
+            "invalid_pixels": 2525,
+            "total_pixels": 2881940
+        },
+        "NDBI": {
+            "minimum": -0.7462068796157837,
+            "maximum": 0.6204681396484375,
+            "mean": -0.02317130823448513,
+            "std": 0.13431151954641637,
+            "valid_pixels": 2879415,
+            "invalid_pixels": 2525,
+            "total_pixels": 2881940
+        }
+    },
+    "area_analysis": {
+        "water": {
+            "category": "Potential surface water",
+            "threshold": 0.0,
+            "total_pixels": 2881940,
+            "valid_pixels": 2879415,
+            "invalid_pixels": 2525,
+            "detected_pixels": 59741,
+            "pixel_area_m2": 88.85852814883113,
+            "estimated_area_m2": 5308497.33013932,
+            "estimated_area_hectares": 530.849733013932,
+            "estimated_area_km2": 5.30849733013932,
+            "coverage_percent": 2.0747617137508834,
+            "valid_area_km2": 255.8605788296666,
+            "method": "Spectral index thresholding",
+            "cloud_mask_applied": true
+        },
+        "vegetation": {
+            "category": "Potential vegetation",
+            "threshold": 0.3,
+            "total_pixels": 2881940,
+            "valid_pixels": 2879415,
+            "invalid_pixels": 2525,
+            "detected_pixels": 1203348,
+            "pixel_area_m2": 88.85852814883113,
+            "estimated_area_m2": 106927732.13083965,
+            "estimated_area_hectares": 10692.773213083965,
+            "estimated_area_km2": 106.92773213083964,
+            "coverage_percent": 41.79140554591818,
+            "valid_area_km2": 255.8605788296666,
+            "method": "Spectral index thresholding",
+            "cloud_mask_applied": true
+        },
+        "builtup": {
+            "category": "Potential built-up area",
+            "threshold": 0.2,
+            "total_pixels": 2881940,
+            "valid_pixels": 2879415,
+            "invalid_pixels": 2525,
+            "detected_pixels": 39820,
+            "pixel_area_m2": 88.85852814883113,
+            "estimated_area_m2": 3538346.5908864555,
+            "estimated_area_hectares": 353.83465908864554,
+            "estimated_area_km2": 3.5383465908864555,
+            "coverage_percent": 1.382919794472141,
+            "valid_area_km2": 255.8605788296666,
+            "method": "Spectral index thresholding",
+            "cloud_mask_applied": true
+        }
+    },
+    "outputs": {
+        "rgb_image": "outputs/rgb_composite.png",
+        "geotiffs": {
+            "NDVI": "outputs/geotiffs/ndvi.tif",
+            "NDWI": "outputs/geotiffs/ndwi.tif",
+            "NDBI": "outputs/geotiffs/ndbi.tif",
+            "water": "outputs/geotiffs/water_mask.tif",
+            "vegetation": "outputs/geotiffs/vegetation_mask.tif",
+            "builtup": "outputs/geotiffs/builtup_mask.tif"
+        },
+        "scl": "outputs/geotiffs/scl.tif"
+    },
+    "limitations": [
+        "Threshold-based area estimates",
+        "SCL quality masking is not ground truth",
+        "Land-cover categories may overlap",
+        "Thresholds require local calibration"
+    ]
+}

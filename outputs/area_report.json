@@ -1,0 +1,50 @@
+{
+    "water": {
+        "category": "Potential surface water",
+        "threshold": 0.0,
+        "total_pixels": 2881940,
+        "valid_pixels": 2879415,
+        "invalid_pixels": 2525,
+        "detected_pixels": 59741,
+        "pixel_area_m2": 88.85852814883113,
+        "estimated_area_m2": 5308497.33013932,
+        "estimated_area_hectares": 530.849733013932,
+        "estimated_area_km2": 5.30849733013932,
+        "coverage_percent": 2.0747617137508834,
+        "valid_area_km2": 255.8605788296666,
+        "method": "Spectral index thresholding",
+        "cloud_mask_applied": true
+    },
+    "vegetation": {
+        "category": "Potential vegetation",
+        "threshold": 0.3,
+        "total_pixels": 2881940,
+        "valid_pixels": 2879415,
+        "invalid_pixels": 2525,
+        "detected_pixels": 1203348,
+        "pixel_area_m2": 88.85852814883113,
+        "estimated_area_m2": 106927732.13083965,
+        "estimated_area_hectares": 10692.773213083965,
+        "estimated_area_km2": 106.92773213083964,
+        "coverage_percent": 41.79140554591818,
+        "valid_area_km2": 255.8605788296666,
+        "method": "Spectral index thresholding",
+        "cloud_mask_applied": true
+    },
+    "builtup": {
+        "category": "Potential built-up area",
+        "threshold": 0.2,
+        "total_pixels": 2881940,
+        "valid_pixels": 2879415,
+        "invalid_pixels": 2525,
+        "detected_pixels": 39820,
+        "pixel_area_m2": 88.85852814883113,
+        "estimated_area_m2": 3538346.5908864555,
+        "estimated_area_hectares": 353.83465908864554,
+        "estimated_area_km2": 3.5383465908864555,
+        "coverage_percent": 1.382919794472141,
+        "valid_area_km2": 255.8605788296666,
+        "method": "Spectral index thresholding",
+        "cloud_mask_applied": true
+    }
+}
