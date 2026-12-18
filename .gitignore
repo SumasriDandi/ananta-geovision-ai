@@ -1,0 +1,67 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Satellite datasets
+data/raw/
+data/processed/
+
+# Generated analytical outputs
+outputs/*
+
+# Portable demonstration reports
+!outputs/analysis_report.json
+!outputs/area_report.json
+
+# Satellite RGB visualization
+!outputs/rgb_composite.png
+
+# Portable demonstration GeoTIFFs
+!outputs/geotiffs/
+outputs/geotiffs/*
+
+!outputs/geotiffs/ndvi.tif
+!outputs/geotiffs/ndwi.tif
+!outputs/geotiffs/ndbi.tif
+!outputs/geotiffs/water_mask.tif
+!outputs/geotiffs/vegetation_mask.tif
+!outputs/geotiffs/builtup_mask.tif
+!outputs/geotiffs/scl.tif
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+*.ckpt
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/

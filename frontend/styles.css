@@ -1,0 +1,489 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+    --background: #050B14;
+    --panel: #0D1B2A;
+    --cyan: #22D3EE;
+    --green: #10B981;
+    --amber: #F59E0B;
+    --text: #E2E8F0;
+    --muted: #94A3B8;
+    --border: #203346;
+}
+
+/* Global application */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1600px;
+}
+
+/* Landing page */
+
+.landing-container {
+    position: relative;
+    text-align: center;
+    padding: 8vh 20px 3vh 20px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.system-label {
+    font-family: 'JetBrains Mono', monospace;
+    color: #22D3EE;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 35px;
+}
+
+.brand-symbol {
+    font-size: 75px;
+    color: #22D3EE;
+    text-shadow: 0 0 35px rgba(34, 211, 238, 0.7);
+    animation: glow 3s infinite alternate;
+}
+
+.brand-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(28px, 5vw, 72px);
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: #F1F5F9;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 35px rgba(34, 211, 238, 0.25);
+}
+
+.brand-ai {
+    color: #22D3EE;
+}
+
+.brand-subtitle {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(12px, 1.4vw, 18px);
+    letter-spacing: 5px;
+    color: #22D3EE;
+    margin-bottom: 30px;
+}
+
+.brand-tagline {
+    font-size: 20px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    color: #CBD5E1;
+    margin-bottom: 25px;
+}
+
+.brand-description {
+    max-width: 700px;
+    margin: auto;
+    color: #94A3B8;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background: rgba(6, 182, 212, 0.08);
+    border: 1px solid #22D3EE;
+    color: #67E8F9;
+    border-radius: 5px;
+    min-height: 52px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    background: rgba(34, 211, 238, 0.18);
+    color: white;
+    border-color: #67E8F9;
+    box-shadow: 0 0 25px rgba(34, 211, 238, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Capability panels */
+
+.capability-card {
+    background: rgba(13, 27, 42, 0.65);
+    border: 1px solid rgba(34, 211, 238, 0.18);
+    border-radius: 8px;
+    padding: 24px 12px;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    transition: all 0.3s ease;
+    min-height: 150px;
+}
+
+.capability-card:hover {
+    border-color: #22D3EE;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(34, 211, 238, 0.12);
+}
+
+.capability-icon {
+    font-size: 28px;
+    color: #22D3EE;
+    margin-bottom: 12px;
+}
+
+.capability-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #E2E8F0;
+    margin-bottom: 8px;
+}
+
+.capability-text {
+    color: #94A3B8;
+    font-size: 12px;
+}
+
+/* Status bar */
+
+.status-bar {
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #94A3B8;
+    margin-top: 45px;
+    padding: 20px;
+    border-top: 1px solid rgba(34, 211, 238, 0.15);
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #10B981;
+    border-radius: 50%;
+    margin-right: 8px;
+    box-shadow: 0 0 10px #10B981;
+    animation: pulse 2s infinite;
+}
+
+/* Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 15px #0891B2;
+    }
+    to {
+        text-shadow: 0 0 45px #22D3EE;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.4;
+    }
+}
+[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+[data-testid="stAppDeployButton"] {
+    display: none !important;
+}
+
+[data-testid="stButton"] button {
+    background: rgba(6, 182, 212, 0.10) !important;
+    border: 1px solid #22D3EE !important;
+    color: #67E8F9 !important;
+    font-family: 'Orbitron', sans-serif !important;
+    border-radius: 5px !important;
+    min-height: 55px;
+    letter-spacing: 2px;
+}
+
+[data-testid="stButton"] button:hover {
+    background: rgba(34, 211, 238, 0.20) !important;
+    box-shadow: 0 0 25px rgba(34, 211, 238, 0.35);
+}
+
+[data-testid="stButton"] button p {
+    color: #67E8F9 !important;
+    font-family: 'Orbitron', sans-serif !important;
+}
+/* =====================================
+   MISSION CONTROL DASHBOARD
+   ===================================== */
+
+.mission-header {
+    padding: 15px 0 25px;
+    border-bottom: 1px solid #203346;
+    margin-bottom: 20px;
+}
+
+.mission-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(22px, 3vw, 38px);
+    font-weight: 700;
+    color: #F1F5F9;
+    letter-spacing: 3px;
+}
+
+.mission-subtitle {
+    font-family: 'JetBrains Mono', monospace;
+    color: #22D3EE;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.mission-status {
+    color: #10B981;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+.section-heading {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #22D3EE;
+    letter-spacing: 2px;
+    margin: 25px 0 15px;
+}
+
+.metric-panel {
+    position: relative;
+    background: linear-gradient(
+        135deg,
+        #0D1B2A,
+        #091321
+    );
+    border: 1px solid #203346;
+    border-top: 2px solid var(--accent);
+    border-radius: 8px;
+    padding: 22px 18px;
+    min-height: 150px;
+    transition: all 0.3s ease;
+}
+
+.metric-panel:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(34, 211, 238, 0.12);
+}
+
+.metric-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: #94A3B8;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.metric-value {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(22px, 2.2vw, 34px);
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.metric-unit {
+    font-size: 13px;
+    color: var(--accent);
+}
+
+.metric-detail {
+    color: #94A3B8;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.technical-panel {
+    background: #0D1B2A;
+    border: 1px solid #203346;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.technical-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #203346;
+}
+
+.technical-row:last-child {
+    border-bottom: none;
+}
+
+.technical-label {
+    color: #94A3B8;
+    font-size: 12px;
+}
+
+.technical-value {
+    color: #E2E8F0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.mission-footer {
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    color: #64748B;
+    font-size: 11px;
+    letter-spacing: 2px;
+    border-top: 1px solid #203346;
+    margin-top: 30px;
+    padding: 20px;
+}
+/* MISSION CONTROL NAVIGATION */
+
+[data-testid="stSidebar"] {
+    background: #091321 !important;
+    border-right: 1px solid #203346;
+}
+
+.sidebar-brand {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #22D3EE;
+    text-align: center;
+    letter-spacing: 4px;
+    margin-top: 15px;
+}
+
+.sidebar-subtitle {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: #94A3B8;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+[data-testid="stSidebar"] button {
+    background: #0D1B2A !important;
+    border: 1px solid #203346 !important;
+    min-height: 48px;
+    border-radius: 5px !important;
+}
+
+[data-testid="stSidebar"] button p {
+    font-size: 10px !important;
+    letter-spacing: 1px !important;
+}
+
+[data-testid="stSidebar"] button:hover {
+    border-color: #22D3EE !important;
+    background: rgba(34, 211, 238, 0.12) !important;
+}
+/* =========================================
+   AGV AI ASSISTANT
+   ========================================= */
+
+.agv-system-panel {
+
+    background: linear-gradient(
+        135deg,
+        #0D1B2A,
+        #091321
+    );
+
+    border: 1px solid #164E63;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 20px;
+
+}
+
+.agv-system-title {
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: #22D3EE;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+
+}
+
+.agv-system-status {
+
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: #10B981;
+
+}
+
+[data-testid="stChatMessage"] {
+
+    background: rgba(13, 27, 42, 0.85);
+    border: 1px solid #1E293B;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+
+}
+
+[data-testid="stChatInput"] {
+
+    background: #0D1B2A;
+    border-radius: 10px;
+
+}
+
+[data-testid="stChatInput"] textarea {
+
+    color: #E2E8F0;
+    font-family: 'Inter', sans-serif;
+
+}
+
+[data-testid="stChatMessage"] strong {
+
+    color: #22D3EE;
+
+}
