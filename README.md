@@ -3,6 +3,8 @@
 
 ### Endless skies. Endless possibilities.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-22D3EE)](https://ananta-geovision-ai-efv2zcpeneim4tqs4uwyzs.streamlit.app/)
+
 An AI-powered geospatial intelligence platform for satellite
 image analysis, spectral interpretation, land-cover estimation
 and conversational Earth observation.
